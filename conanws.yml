@@ -1,0 +1,5 @@
+packages:
+- path: libs/aoc-common
+  ref: aoc-common/0.1
+- path: days/day01
+  ref: day01/0.1

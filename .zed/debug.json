@@ -1,0 +1,11 @@
+[
+  {
+    "label": "day01: debug on test.txt",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "day01: build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/days/day01/build/Debug/day01",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": ["$ZED_WORKTREE_ROOT/days/day01/test.txt", null, null]
+  }
+]
