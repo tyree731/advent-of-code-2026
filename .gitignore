@@ -1,5 +1,8 @@
 build/
-CMakeUserPresets.json
 .cache/
 .DS_Store
 input*.txt
+
+# meson downloads wrap sources into subprojects/; only the .wrap files are tracked
+subprojects/*
+!subprojects/*.wrap

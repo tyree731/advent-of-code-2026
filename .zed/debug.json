@@ -1,30 +1,1634 @@
 [
   {
-    "label": "day01: debug on test.txt",
+    "label": "day01 part 1 (test.txt)",
     "adapter": "CodeLLDB",
     "request": "launch",
-    "build": "day01: build (Debug)",
-    "program": "$ZED_WORKTREE_ROOT/days/day01/build/Debug/day01",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day01/day01",
+    "args": [
+      "--part",
+      "1"
+    ],
     "cwd": "$ZED_WORKTREE_ROOT",
-    "stdio": ["$ZED_WORKTREE_ROOT/days/day01/test.txt", null, null]
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day01/test.txt",
+      null,
+      null
+    ]
   },
   {
-    "label": "day02: debug on test.txt",
+    "label": "day01 part 1 (input.txt)",
     "adapter": "CodeLLDB",
     "request": "launch",
-    "build": "day02: build (Debug)",
-    "program": "$ZED_WORKTREE_ROOT/days/day02/build/Debug/day02",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day01/day01",
+    "args": [
+      "--part",
+      "1"
+    ],
     "cwd": "$ZED_WORKTREE_ROOT",
-    "stdio": ["$ZED_WORKTREE_ROOT/days/day02/test.txt", null, null]
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day01/input.txt",
+      null,
+      null
+    ]
   },
   {
-    "label": "day02: debug part 2 on test.txt",
+    "label": "day01 part 2 (test.txt)",
     "adapter": "CodeLLDB",
     "request": "launch",
-    "build": "day02: build (Debug)",
-    "program": "$ZED_WORKTREE_ROOT/days/day02/build/Debug/day02",
-    "args": ["--part", "2"],
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day01/day01",
+    "args": [
+      "--part",
+      "2"
+    ],
     "cwd": "$ZED_WORKTREE_ROOT",
-    "stdio": ["$ZED_WORKTREE_ROOT/days/day02/test.txt", null, null]
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day01/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day01 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day01/day01",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day01/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day02 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day02/day02",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day02/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day02 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day02/day02",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day02/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day02 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day02/day02",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day02/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day02 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day02/day02",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day02/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day03 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day03/day03",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day03/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day03 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day03/day03",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day03/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day03 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day03/day03",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day03/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day03 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day03/day03",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day03/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day04 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day04/day04",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day04/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day04 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day04/day04",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day04/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day04 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day04/day04",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day04/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day04 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day04/day04",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day04/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day05 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day05/day05",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day05/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day05 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day05/day05",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day05/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day05 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day05/day05",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day05/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day05 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day05/day05",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day05/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day06 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day06/day06",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day06/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day06 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day06/day06",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day06/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day06 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day06/day06",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day06/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day06 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day06/day06",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day06/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day07 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day07/day07",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day07/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day07 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day07/day07",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day07/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day07 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day07/day07",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day07/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day07 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day07/day07",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day07/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day08 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day08/day08",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day08/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day08 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day08/day08",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day08/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day08 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day08/day08",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day08/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day08 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day08/day08",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day08/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day09 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day09/day09",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day09/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day09 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day09/day09",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day09/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day09 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day09/day09",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day09/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day09 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day09/day09",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day09/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day10 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day10/day10",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day10/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day10 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day10/day10",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day10/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day10 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day10/day10",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day10/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day10 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day10/day10",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day10/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day11 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day11/day11",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day11/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day11 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day11/day11",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day11/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day11 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day11/day11",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day11/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day11 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day11/day11",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day11/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day12 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day12/day12",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day12/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day12 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day12/day12",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day12/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day12 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day12/day12",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day12/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day12 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day12/day12",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day12/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day13 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day13/day13",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day13/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day13 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day13/day13",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day13/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day13 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day13/day13",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day13/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day13 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day13/day13",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day13/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day14 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day14/day14",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day14/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day14 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day14/day14",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day14/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day14 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day14/day14",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day14/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day14 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day14/day14",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day14/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day15 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day15/day15",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day15/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day15 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day15/day15",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day15/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day15 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day15/day15",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day15/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day15 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day15/day15",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day15/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day16 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day16/day16",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day16/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day16 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day16/day16",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day16/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day16 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day16/day16",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day16/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day16 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day16/day16",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day16/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day17 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day17/day17",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day17/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day17 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day17/day17",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day17/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day17 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day17/day17",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day17/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day17 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day17/day17",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day17/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day18 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day18/day18",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day18/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day18 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day18/day18",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day18/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day18 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day18/day18",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day18/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day18 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day18/day18",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day18/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day19 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day19/day19",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day19/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day19 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day19/day19",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day19/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day19 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day19/day19",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day19/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day19 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day19/day19",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day19/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day20 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day20/day20",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day20/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day20 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day20/day20",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day20/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day20 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day20/day20",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day20/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day20 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day20/day20",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day20/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day21 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day21/day21",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day21/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day21 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day21/day21",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day21/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day21 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day21/day21",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day21/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day21 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day21/day21",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day21/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day22 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day22/day22",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day22/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day22 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day22/day22",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day22/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day22 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day22/day22",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day22/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day22 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day22/day22",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day22/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day23 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day23/day23",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day23/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day23 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day23/day23",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day23/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day23 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day23/day23",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day23/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day23 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day23/day23",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day23/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day24 part 1 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day24/day24",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day24/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day24 part 1 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day24/day24",
+    "args": [
+      "--part",
+      "1"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day24/input.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day24 part 2 (test.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day24/day24",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day24/test.txt",
+      null,
+      null
+    ]
+  },
+  {
+    "label": "day24 part 2 (input.txt)",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "build (Debug)",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/days/day24/day24",
+    "args": [
+      "--part",
+      "2"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stdio": [
+      "$ZED_WORKTREE_ROOT/days/day24/input.txt",
+      null,
+      null
+    ]
   }
 ]

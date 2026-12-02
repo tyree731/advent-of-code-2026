@@ -1,37 +1,501 @@
 [
   {
-    "label": "day01: build",
-    "command": "conan workspace build --pkg day01/0.1",
+    "label": "setup",
+    "command": "meson setup --reconfigure build/release --buildtype=release && meson setup --reconfigure build/debug --buildtype=debug"
+  },
+  {
+    "label": "build",
+    "command": "meson compile -C build/release",
     "save": "all"
   },
   {
-    "label": "day01: run on test.txt",
-    "command": "conan workspace build --pkg day01/0.1 && ./days/day01/build/Release/day01 < days/day01/test.txt",
+    "label": "build (Debug)",
+    "command": "meson compile -C build/debug",
     "save": "all"
   },
   {
-    "label": "day01: build (Debug)",
-    "command": "conan workspace build --pkg day01/0.1 -s build_type=Debug",
+    "label": "test",
+    "command": "meson test -C build/release --print-errorlogs",
     "save": "all"
   },
   {
-    "label": "day02: build",
-    "command": "conan workspace build --pkg day02/0.1",
+    "label": "day01 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day01/day01 --part 1 < days/day01/test.txt",
     "save": "all"
   },
   {
-    "label": "day02: run on test.txt",
-    "command": "conan workspace build --pkg day02/0.1 && ./days/day02/build/Release/day02 < days/day02/test.txt",
+    "label": "day01 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day01/day01 --part 1 < days/day01/input.txt",
     "save": "all"
   },
   {
-    "label": "day02: run part 2 on test.txt",
-    "command": "conan workspace build --pkg day02/0.1 && ./days/day02/build/Release/day02 --part 2 < days/day02/test.txt",
+    "label": "day01 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day01/day01 --part 2 < days/day01/test.txt",
     "save": "all"
   },
   {
-    "label": "day02: build (Debug)",
-    "command": "conan workspace build --pkg day02/0.1 -s build_type=Debug",
+    "label": "day01 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day01/day01 --part 2 < days/day01/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day02 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day02/day02 --part 1 < days/day02/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day02 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day02/day02 --part 1 < days/day02/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day02 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day02/day02 --part 2 < days/day02/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day02 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day02/day02 --part 2 < days/day02/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day03 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day03/day03 --part 1 < days/day03/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day03 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day03/day03 --part 1 < days/day03/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day03 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day03/day03 --part 2 < days/day03/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day03 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day03/day03 --part 2 < days/day03/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day04 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day04/day04 --part 1 < days/day04/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day04 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day04/day04 --part 1 < days/day04/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day04 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day04/day04 --part 2 < days/day04/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day04 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day04/day04 --part 2 < days/day04/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day05 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day05/day05 --part 1 < days/day05/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day05 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day05/day05 --part 1 < days/day05/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day05 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day05/day05 --part 2 < days/day05/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day05 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day05/day05 --part 2 < days/day05/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day06 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day06/day06 --part 1 < days/day06/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day06 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day06/day06 --part 1 < days/day06/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day06 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day06/day06 --part 2 < days/day06/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day06 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day06/day06 --part 2 < days/day06/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day07 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day07/day07 --part 1 < days/day07/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day07 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day07/day07 --part 1 < days/day07/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day07 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day07/day07 --part 2 < days/day07/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day07 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day07/day07 --part 2 < days/day07/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day08 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day08/day08 --part 1 < days/day08/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day08 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day08/day08 --part 1 < days/day08/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day08 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day08/day08 --part 2 < days/day08/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day08 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day08/day08 --part 2 < days/day08/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day09 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day09/day09 --part 1 < days/day09/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day09 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day09/day09 --part 1 < days/day09/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day09 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day09/day09 --part 2 < days/day09/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day09 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day09/day09 --part 2 < days/day09/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day10 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day10/day10 --part 1 < days/day10/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day10 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day10/day10 --part 1 < days/day10/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day10 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day10/day10 --part 2 < days/day10/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day10 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day10/day10 --part 2 < days/day10/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day11 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day11/day11 --part 1 < days/day11/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day11 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day11/day11 --part 1 < days/day11/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day11 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day11/day11 --part 2 < days/day11/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day11 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day11/day11 --part 2 < days/day11/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day12 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day12/day12 --part 1 < days/day12/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day12 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day12/day12 --part 1 < days/day12/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day12 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day12/day12 --part 2 < days/day12/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day12 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day12/day12 --part 2 < days/day12/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day13 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day13/day13 --part 1 < days/day13/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day13 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day13/day13 --part 1 < days/day13/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day13 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day13/day13 --part 2 < days/day13/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day13 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day13/day13 --part 2 < days/day13/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day14 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day14/day14 --part 1 < days/day14/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day14 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day14/day14 --part 1 < days/day14/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day14 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day14/day14 --part 2 < days/day14/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day14 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day14/day14 --part 2 < days/day14/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day15 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day15/day15 --part 1 < days/day15/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day15 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day15/day15 --part 1 < days/day15/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day15 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day15/day15 --part 2 < days/day15/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day15 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day15/day15 --part 2 < days/day15/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day16 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day16/day16 --part 1 < days/day16/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day16 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day16/day16 --part 1 < days/day16/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day16 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day16/day16 --part 2 < days/day16/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day16 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day16/day16 --part 2 < days/day16/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day17 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day17/day17 --part 1 < days/day17/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day17 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day17/day17 --part 1 < days/day17/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day17 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day17/day17 --part 2 < days/day17/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day17 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day17/day17 --part 2 < days/day17/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day18 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day18/day18 --part 1 < days/day18/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day18 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day18/day18 --part 1 < days/day18/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day18 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day18/day18 --part 2 < days/day18/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day18 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day18/day18 --part 2 < days/day18/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day19 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day19/day19 --part 1 < days/day19/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day19 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day19/day19 --part 1 < days/day19/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day19 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day19/day19 --part 2 < days/day19/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day19 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day19/day19 --part 2 < days/day19/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day20 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day20/day20 --part 1 < days/day20/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day20 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day20/day20 --part 1 < days/day20/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day20 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day20/day20 --part 2 < days/day20/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day20 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day20/day20 --part 2 < days/day20/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day21 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day21/day21 --part 1 < days/day21/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day21 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day21/day21 --part 1 < days/day21/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day21 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day21/day21 --part 2 < days/day21/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day21 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day21/day21 --part 2 < days/day21/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day22 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day22/day22 --part 1 < days/day22/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day22 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day22/day22 --part 1 < days/day22/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day22 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day22/day22 --part 2 < days/day22/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day22 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day22/day22 --part 2 < days/day22/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day23 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day23/day23 --part 1 < days/day23/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day23 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day23/day23 --part 1 < days/day23/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day23 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day23/day23 --part 2 < days/day23/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day23 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day23/day23 --part 2 < days/day23/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day24 part 1 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day24/day24 --part 1 < days/day24/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day24 part 1 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day24/day24 --part 1 < days/day24/input.txt",
+    "save": "all"
+  },
+  {
+    "label": "day24 part 2 (test.txt)",
+    "command": "meson compile -C build/release && build/release/days/day24/day24 --part 2 < days/day24/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day24 part 2 (input.txt)",
+    "command": "meson compile -C build/release && build/release/days/day24/day24 --part 2 < days/day24/input.txt",
     "save": "all"
   }
 ]

@@ -5,42 +5,58 @@ This project is tracking my progress on the 2026 Advent of Code challenge, with 
 # Configuring
 
 - Install a C++ compiler (on macOS: `xcode-select --install`)
-- Install [CMake](https://cmake.org/download/) and [Conan 2](https://docs.conan.io/2/installation.html) (on macOS: `brew install cmake conan`)
-- Create a Conan profile and set it to C++23:
+- Install [Meson](https://mesonbuild.com/Getting-meson.html) and [Ninja](https://ninja-build.org/) (on macOS: `brew install meson ninja`)
+
+Then, from the root project directory, create the release and debug build directories (Catch2 is downloaded
+automatically on the first setup):
 
 ```
-$ conan profile detect
+$ meson setup build/release --buildtype=release
+$ meson setup build/debug --buildtype=debug
 ```
-
-Then set `compiler.cppstd=23` in `~/.conan2/profiles/default`.
 
 # Building
 
-This project uses Conan workspaces, so to build every project you simply run the following within the root project directory:
-
 ```
-$ conan workspace build
+$ meson compile -C build/release
 ```
 
-To build a single day (along with the common libraries it depends on):
+Use `build/debug` instead for a debug build.
+
+# Testing
 
 ```
-$ conan workspace build --pkg day01/0.1
+$ meson test -C build/release
 ```
 
-For a debug build, add `-s build_type=Debug`.
+Add `--print-errorlogs` to see Catch2's output for failing tests.
 
 # Running
 
-Executables can be found in `./days/<day>/build/Release/` (or `build/Debug/` for debug builds). All solutions read their
+Executables can be found in `./build/release/days/<day>/<day>` (or `build/debug/...`). All solutions read their
 inputs from standard input, so you'll need to pipe the input into the program. For example:
 
 ```
-$ ./days/day01/build/Release/day01 < days/day01/test.txt
+$ ./build/release/days/day01/day01 --part 2 < days/day01/test.txt
 ```
+
+The `.zed/` folder has tasks to set up, build and test, plus run tasks and debugger configurations for each day
+(`dayNN part 1|2`) that feed in that day's `test.txt`.
+
+# Adding a day
+
+1. Create `days/day03/src/main.cpp`, plus `days/day03/test.txt` for the puzzle's example input
+2. Create `days/day03/meson.build` containing:
+
+   ```
+   executable(day, 'src/main.cpp', dependencies: aoc_common_dep)
+   ```
+
+3. Add `'day03'` to the `days` list in the root `meson.build`
 
 # Layout
 
-- `libs/aoc-common/` - shared helpers (reading input, splitting lines, parsing numbers)
-- `days/dayNN/` - one CLI per day
-- `conanws.yml` - the list of workspace packages; add a new day with `conan workspace add days/dayNN`
+- `meson.build` - the project, and the list of days
+- `libs/aoc-common/` - shared helpers (reading input, splitting lines, parsing numbers) and their Catch2 tests
+- `days/dayNN/` - one CLI per day (`src/main.cpp`, `meson.build`, `test.txt`)
+- `subprojects/catch2.wrap` - Catch2, fetched by Meson from WrapDB
