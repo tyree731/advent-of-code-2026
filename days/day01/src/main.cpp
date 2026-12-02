@@ -1,6 +1,7 @@
 #include "aoc-common/input.h"
 
 #include <algorithm>
+#include <cstdlib>
 #include <iostream>
 #include <map>
 
@@ -25,11 +26,11 @@ int main(int argc, char** argv) {
     const auto& lines = split_lines(input);
     const auto& nums = parse_ints(lines);
     if (!nums) {
-        std::cerr << "error: day1: input contained a line that isn't an integer" << std::endl;
-        return 1;
+        std::println("error: day1: input contained a line that isn't an integer");
+        return EXIT_FAILURE;
     } else if (nums->size() < 3) {
-        std::cerr << "error: day1: fewer than 3 numbers" << std::endl;
-        return 1;
+        std::println("error: day1: fewer than 3 numbers");
+        return EXIT_FAILURE;
     }
 
     std::map<int64_t, int64_t> items_counts = {};
@@ -54,6 +55,6 @@ int main(int argc, char** argv) {
         top_3.push_back(items_counts_vec[i].first);
     }
 
-    std::cout << multiply(top_3) << std::endl;
-    return 0;
+    std::println("{}", multiply(top_3));
+    return EXIT_SUCCESS;
 }

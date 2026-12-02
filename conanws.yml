@@ -3,3 +3,5 @@ packages:
   ref: aoc-common/0.1
 - path: days/day01
   ref: day01/0.1
+- path: days/day02
+  ref: day02/0.1

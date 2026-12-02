@@ -13,5 +13,25 @@
     "label": "day01: build (Debug)",
     "command": "conan workspace build --pkg day01/0.1 -s build_type=Debug",
     "save": "all"
+  },
+  {
+    "label": "day02: build",
+    "command": "conan workspace build --pkg day02/0.1",
+    "save": "all"
+  },
+  {
+    "label": "day02: run on test.txt",
+    "command": "conan workspace build --pkg day02/0.1 && ./days/day02/build/Release/day02 < days/day02/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day02: run part 2 on test.txt",
+    "command": "conan workspace build --pkg day02/0.1 && ./days/day02/build/Release/day02 --part 2 < days/day02/test.txt",
+    "save": "all"
+  },
+  {
+    "label": "day02: build (Debug)",
+    "command": "conan workspace build --pkg day02/0.1 -s build_type=Debug",
+    "save": "all"
   }
 ]
