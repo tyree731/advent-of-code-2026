@@ -7,6 +7,9 @@
 #include <string_view>
 #include <vector>
 
+// Trim newline characters from the end of a string
+std::string trim_newlines(std::string input);
+
 // Get `--part <1/2>` from argv
 std::optional<int> parse_part(int argc, char** argv);
 

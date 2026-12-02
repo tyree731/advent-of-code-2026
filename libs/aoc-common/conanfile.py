@@ -7,17 +7,23 @@ class AocCommonRecipe(ConanFile):
     version = "0.1"
     package_type = "static-library"
     settings = "os", "compiler", "build_type", "arch"
-    exports_sources = "CMakeLists.txt", "include/*", "src/*"
+    exports_sources = "CMakeLists.txt", "include/*", "src/*", "tests/*"
 
     def layout(self):
         cmake_layout(self)
-        # Tells the days where to find headers and the built library while this package is editable
         self.cpp.source.includedirs = ["include"]
         self.cpp.build.libdirs = ["."]
 
+    def build_requirements(self):
+        self.test_requires("catch2/3.16.1")
+
     def generate(self):
         CMakeDeps(self).generate()
-        CMakeToolchain(self).generate()
+        tc = CMakeToolchain(self)
+        tc.cache_variables["BUILD_TESTING"] = (
+            "ON"  # always compile tests; `make test` runs them
+        )
+        tc.generate()
 
     def build(self):
         cmake = CMake(self)

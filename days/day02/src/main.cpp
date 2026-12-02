@@ -24,7 +24,7 @@ constexpr std::vector<std::vector<size_t>> build_jump_table(const std::string& p
             jump_table[static_cast<size_t>(pattern[i])][static_cast<size_t>(pattern[j])] = jump;
         }
         for (int j = i; j >= 0; j--) {
-            int jump = 6 - (i - j);
+            int jump = psize - (i - j);
             jump_table[static_cast<size_t>(pattern[i])][static_cast<size_t>(pattern[j])] = jump;
         }
     }

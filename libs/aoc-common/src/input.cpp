@@ -10,6 +10,15 @@
 #include <string_view>
 #include <vector>
 
+std::string trim_newlines(std::string input) {
+    const auto last_one = input.find_last_not_of("\r\n");
+    if (last_one == std::string::npos) {
+        return std::move(input);
+    }
+    input.resize(input.find_last_not_of("\r\n") + 1);
+    return std::move(input);
+}
+
 std::optional<int> parse_part(int argc, char** argv) {
     std::vector<std::string_view> args(argv + 1, argv + argc);
     auto it = std::ranges::find(args, "--part");
