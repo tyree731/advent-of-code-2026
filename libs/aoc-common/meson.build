@@ -13,10 +13,7 @@ aoc_common_dep = declare_dependency(
 aoc_common_tests = executable(
   'aoc-common-tests',
   'tests/input_test.cpp',
-  dependencies: [
-    aoc_common_dep,
-    dependency('catch2-with-main', default_options: ['tests=false']),
-  ],
+  dependencies: [aoc_common_dep, catch2_dep],
   override_options: target_opts,
 )
 test('aoc-common', aoc_common_tests)
